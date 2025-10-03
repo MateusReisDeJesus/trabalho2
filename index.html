@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Diário do Futuro</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background: #0a0d14;
+            color: #f0f0f0;
+            font-family: "Inter", sans-serif;
+        }
+        header {
+            background: linear-gradient(135deg, #7ef9a4, #7ac7ff);
+        }
+        .nav-link {color: #fff !important; font-weight: 500;}
+        .hero-section {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 3rem 0;
+        }
+        .hero-section img {max-width: 400px;}
+        .formulario {background: rgba(255,255,255,0.05); backdrop-filter: blur(8px); padding: 2rem;}
+        footer {background:#05070d; color:#aaa;}
+    </style>
+</head>
+
+<body>
+    <header class="p-4">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <h1 class="text-dark fw-bold bg-light px-3 py-2 rounded">DF</h1>
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#entradas">Entradas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div>
+                <button id="aumentar-fonte" class="btn btn-light fw-bold">A+</button>
+                <button id="diminuir-fonte" class="btn btn-light fw-bold">A-</button>
+                <button id="alterna-contraste" class="btn btn-light fw-bold"><i class="bi bi-shadows"></i></button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section id="inicio" class="hero-section">
+            <div>
+                <h2 class="display-5 fw-bold">Bem-vindo ao seu <span class="text-info">Diário do Futuro</span></h2>
+                <p class="lead">Registre seus pensamentos, planeje suas memórias e proteja suas ideias para o amanhã.</p>
+                <a href="#entradas" class="btn btn-primary btn-lg">Criar nova entrada</a>
+            </div>
+            <img src="https://cdn-icons-png.flaticon.com/512/3208/3208676.png" alt="Diário futurista" class="img-fluid">
+        </section>
+
+        <section id="entradas" class="my-5" tabindex="0" aria-label="Seção de entradas do diário futurista">
+            <h2 class="text-center mb-4">Minhas Entradas</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card bg-dark text-light mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title">Primeira entrada</h5>
+                            <p class="card-text">Hoje refleti sobre o futuro da tecnologia e como ela pode transformar memórias pessoais em algo eterno.</p>
+                            <p class="small text-info">😌 tranquilo • 02/10/2025</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-dark text-light mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title">Uma ideia</h5>
+                            <p class="card-text">E se pudéssemos conversar com nossos eus do futuro através de textos preservados na nuvem?</p>
+                            <p class="small text-info">🔥 inspirado • 01/10/2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="my-5">
+            <div class="container p-4 d-flex justify-content-center">
+                <div class="col-md-8 formulario rounded-4">
+                    <h2 class="mb-3">Entre em contato</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" class="form-control" placeholder="Digite seu nome">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="Digite seu email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" class="form-control" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-info w-100">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp mx-2"></i>
+        <i class="bi bi-instagram mx-2"></i>
+        <i class="bi bi-tiktok mx-2"></i>
+        <p class="mt-3">© 2025 Diário do Futuro — Projeto fictício.</p>
+    </footer>
+
+    <script>
+        document.getElementById("aumentar-fonte").addEventListener("click", () => {
+            document.body.style.fontSize = "larger";
+        });
+        document.getElementById("diminuir-fonte").addEventListener("click", () => {
+            document.body.style.fontSize = "smaller";
+        });
+        document.getElementById("alterna-contraste").addEventListener("click", () => {
+            document.body.classList.toggle("bg-light");
+            document.body.classList.toggle("text-dark");
+        });
+    </script>
+</body>
+</html>
